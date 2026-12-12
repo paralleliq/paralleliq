@@ -79,8 +79,8 @@
   <div class="two-col">
     <div class="section">
       <div class="section-title">The problem</div>
-      <p><strong>AI is moving into production faster than GPUs arrive.</strong> Lead times we are quoted run six to nine months, so teams over-provision what they have.</p>
-      <p><strong>The capacity is there, but invisible.</strong> Research consistently reports GPU utilization below 50%, and we estimate about half of GPU capacity is wasted: models on the wrong GPU, idle or oversized deployments, autoscalers set wrong. Utilization dashboards can't tell which, because they don't know the model.</p>
+      <p><strong>AI is moving into production faster than GPUs arrive.</strong> The GPU lead times we have been quoted run from about 32 weeks to nine months, so teams over-provision what they have.</p>
+      <p><strong>The capacity is there, but invisible.</strong> Surveys of enterprises running their own GPUs report that most are at or below 50% utilization, and we estimate about half of GPU capacity is wasted: models on the wrong GPU, idle or oversized deployments, autoscalers set wrong. Utilization dashboards can't tell which, because they don't know the model.</p>
     </div>
     <div class="section">
       <div class="section-title">Why now</div>
@@ -100,7 +100,7 @@
       <div class="step"><div class="step-title">Capacity, priced</div><div class="step-desc">Each finding carries an estimated dollar figure at the customer's GPU prices. We target recovering 20–40% of the waste: 10–20% of GPU spend.</div></div>
       <div class="step"><div class="step-title">Human in the loop</div><div class="step-desc">A named person approves each change; an opt-in in-cluster actuator applies it with undo, and every approval lands in a hash-chained audit trail.</div></div>
     </div>
-    <p style="margin-top: 6px;"><strong>Built and running today:</strong> a read-only OpenTelemetry collector installed with Helm, 12 detection rules covering idle capacity, GPU sizing, batch jobs, fragmentation, GPU hardware faults and endpoint exposure, the approval workflow and actuator, and a dashboard. Every finding comes from a deterministic rule with the evidence that fired it, not a black-box model. The collector sends metadata and metrics out; no model weights, prompts or responses leave your cluster. <strong>Complementary to autoscalers</strong> such as ScaleOps and Cast AI: they react to load, we size the envelope they work in, from a week of history.</p>
+    <p style="margin-top: 6px;"><strong>Built and running today:</strong> a read-only OpenTelemetry collector installed with Helm, 12 detection rules covering idle capacity, GPU sizing, batch jobs, fragmentation, GPU hardware faults and endpoint exposure, the approval workflow and actuator, and a dashboard. Every finding comes from a deterministic rule with the evidence that fired it, not a black-box model. The collector sends metadata and metrics out; no model weights, prompts or responses leave your cluster. <strong>Keep your autoscaler.</strong> Tools such as ScaleOps and Cast AI pack and scale GPUs; we find what they don't look at: failing GPUs, models on the wrong GPU type, exposed endpoints and capacity a job can't use.</p>
   </div>
 
   <div class="two-col">
@@ -109,7 +109,7 @@
       <ul class="list">
         <li><strong>Enterprise AI teams</strong> running self-hosted inference on GPUs they own or have committed to.</li>
         <li><strong>GPU clouds and inference platforms</strong> that want higher utilization from the capacity they operate.</li>
-        <li><strong>Runtimes today:</strong> vLLM on NVIDIA; TensorRT-LLM and SGLang are next.</li>
+        <li><strong>Runtimes:</strong> vLLM on NVIDIA GPUs today; other runtimes are on the roadmap.</li>
       </ul>
     </div>
     <div class="section">
@@ -136,7 +136,7 @@
       <div class="cta-sub" style="margin-top:3px">A live demo is available on request.</div>
     </div>
   </div>
-  <div class="fine">Waste and recovery figures are ParallelIQ estimates and targets, not customer results. Lead times are from our own conversations with a hardware maker and a GPU cloud in 2026.</div>
+  <div class="fine">Waste and recovery figures are ParallelIQ estimates and targets, not customer results. Lead times are quotes from our own conversations with a hardware maker and a GPU cloud in 2026. Utilization survey: VentureBeat VB Pulse, 2026.</div>
 
 </body>
 </html>
