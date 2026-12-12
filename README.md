@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://paralleliq.ai">
-    <img src="./branding/readme-preview.png" alt="ParallelIQ — Your cluster is running. 20–40% of it is wasted. Your monitoring sees GPUs. It doesn't see models. The model-aware GPU fleet optimization layer for AI infrastructure." width="100%" />
+  <a href="https://github.com/paralleliq/paralleliq/raw/main/branding/paralleliq-one-pager.pdf">
+    <img src="./branding/paralleliq-one-pager.png" alt="ParallelIQ one-pager. Recover the compute capacity you've already paid for. Model-aware optimization for GPU inference clusters: it finds the capacity hiding in GPUs a company already owns, prices it, and recovers it with a human approving every change." width="100%" />
   </a>
 </p>
+
+<p align="center"><sub><a href="https://github.com/paralleliq/paralleliq/raw/main/branding/paralleliq-one-pager.pdf">Download the one-pager (PDF)</a></sub></p>
 
 <p align="center">
   <a href="https://paralleliq.ai/gpu-waste-calculator"><img src="https://img.shields.io/badge/Estimate%20Your%20Waste-22d3ee?style=for-the-badge&labelColor=04060d" alt="Estimate Your Waste" /></a>
@@ -36,5 +38,5 @@
 | **Headquarters** | San Francisco, California |
 
 <div align="center">
-<sub>© ParallelIQ · The model-aware GPU fleet optimization layer for AI infrastructure</sub>
+<sub>© ParallelIQ · Recover the compute capacity you've already paid for</sub>
 </div>
