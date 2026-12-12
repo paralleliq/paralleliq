@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://paralleliq.ai/gpu-waste-calculator"><img src="https://img.shields.io/badge/Estimate%20Your%20Waste-22d3ee?style=for-the-badge&labelColor=04060d" alt="Estimate Your Waste" /></a>
   <a href="https://paralleliq.ai/get-started/self-serve"><img src="https://img.shields.io/badge/Scan%20Your%20Cluster%20(Free)-0c1322?style=for-the-badge&labelColor=04060d" alt="Scan Your Cluster" /></a>
+  <a href="https://github.com/paralleliq/piqc#-quick-start"><img src="https://img.shields.io/badge/Get%20piqc%20(Open%20Source)-0c1322?style=for-the-badge&labelColor=04060d" alt="Get piqc, the open-source scanner" /></a>
 </p>
 
 <p align="center">
