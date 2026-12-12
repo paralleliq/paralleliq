@@ -34,7 +34,7 @@
 | | |
 |---|---|
 | **Website** | [paralleliq.ai](https://paralleliq.ai) |
-| **Business inquiries** | [sam@paralleliq.ai](mailto:sam@paralleliq.ai) |
+| **Business inquiries** | [info@paralleliq.ai](mailto:info@paralleliq.ai) |
 | **Founder & CEO** | Sam Hosseini, Ph.D. |
 | **Headquarters** | San Francisco, California |
 
